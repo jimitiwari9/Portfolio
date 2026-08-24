@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Jimi Tiwari, a passionate Computer Science student and web developer.">
+    <title>Jimi Tiwari |Student Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+
+    <div class="bg-orbs">
+        <div id="blob"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+
+        <!-- Ambient shapes for depth -->
+        <div class="shape cube cube-1"></div>
+        <div class="shape cube cube-2"></div>
+        <div class="shape ring ring-1"></div>
+    </div>
+    <div id="blob-blur"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo hover-target">JT6<span></span></a>
+            <div class="nav-right">
+                <div class="nav-links">
+                    <a href="#about" class="hover-target">About</a>
+                    <a href="#skills" class="hover-target">Skills</a>
+                    <a href="#projects" class="hover-target">Projects</a>
+                    <a href="#education" class="hover-target">Education</a>
+                    <a href="#certifications" class="hover-target">Certifications</a>
+                </div>
+                <button id="theme-toggle" class="theme-btn hover-target" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting slide-in-left">Hi, I'm</p>
+                <h1 class="name slide-in-left delay-1">Jimi Tiwari</h1>
+                <h2 class="motto slide-in-left delay-2">Coffee &bull; Code &bull; Create</h2>
+                <p class="summary slide-in-left delay-3">
+                    Motivated Computer Science and Engineering student with hands-on experience in web development,
+                    Python, C/C++, and Arduino-based embedded systems. Interested in cybersecurity and software
+                    development, with experience building and deploying practical web projects and IoT solutions. Eager
+                    to apply technical skills through internships, projects, and collaborative opportunities.
+                </p>
+                <div class="contact-chips slide-in-up delay-4">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jimitiwari6@gmail.com" target="_blank"
+                        class="chip hover-target"><i class="fas fa-envelope"></i>
+                        jimitiwari6@gmail.com</a>
+                    <a href="tel:+918839202850" class="chip hover-target"><i class="fas fa-phone"></i> +91
+                        8839202850</a>
+                </div>
+                <div class="social-links slide-in-up delay-5" style="align-items: center;">
+                    <a href="http://www.linkedin.com/in/jimitiwari6/" target="_blank"
+                        class="social-icon hover-target"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/jimitiwari6-hub" target="_blank" class="social-icon hover-target"><i
+                            class="fab fa-github"></i></a>
+                    <a href="cv.pdf" target="_blank" class="chip hover-target primary-chip"
+                        style="margin-left: 10px;"><i class="fas fa-file-download"></i> Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-img-container slide-in-right delay-2 hover-scale">
+                <img src="jimi.png" alt="Jimi Tiwari" class="hero-img">
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title fade-up">My <span>Skills</span></h2>
+            <div class="skills-container fade-up delay-1">
+                <div class="skill-card glass tilt-card hover-target">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-card glass tilt-card hover-target">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Tools & Platforms</h3>
+                    <div class="tags">
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Arduino IDE</span>
+                        <span class="tag">Netlify</span>
+                        <span class="tag">Figma</span>
+                    </div>
+                </div>
+                <div class="skill-card glass tilt-card hover-target">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="tags">
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Quick Learner</span>
+                        <span class="tag">Team Collaboration</span>
+                        <span class="tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title fade-up">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <div class="project-card glass fade-up tilt-card hover-target">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">May '26</div>
+                            <h3>Obstacle Detection Stick</h3>
+                            <div class="tech-stack">
+                                <span>Arduino IDE</span><span>Embedded</span><span>HC-SR04</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Built a low-cost assistive smart stick, reducing estimated implementation cost by ~60%.
+                            </li>
+                            <li>Integrated HC-SR04 ultrasonic sensor for real-time obstacle detection.</li>
+                            <li>Programmed Arduino UNO achieving ~95% detection reliability.</li>
+                            <li>Implemented buzzer + LED alerts, improving awareness by ~40%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-1">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Apr '26</div>
+                            <div class="project-title-row">
+                                <h3>Gram Seva</h3>
+                                <a href="https://gramsevaa.netlify.app" target="_blank"
+                                    class="external-link hover-target"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                            <div class="tech-stack">
+                                <span>HTML5</span><span>CSS</span><span>JavaScript</span><span>Netlify</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Developed rural services platform covering 4+ core modules.</li>
+                            <li>Designed a 7-day escalation mechanism, improving follow-up efficiency by ~50%.</li>
+                            <li>Added digital document access, reducing manual steps by ~60%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-2">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Mar '26</div>
+                            <div class="project-title-row">
+                                <h3>RKR Logistics</h3>
+                                <a href="https://rkrlogistics.netlify.app" target="_blank"
+                                    class="external-link hover-target"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                            <div class="tech-stack">
+                                <span>HTML5</span><span>CSS</span><span>JavaScript</span><span>Netlify</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Developed a responsive logistics website with 3+ major sections.</li>
+                            <li>Implemented JS-based interactive elements, improving interaction by ~30%.</li>
+                            <li>Optimized desktop/mobile UI, increasing responsive usability by ~40%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-3">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Jan '26</div>
+                            <div class="project-title-row">
+                                <h3>GapVice</h3>
+                                <a href="https://gapvice.netlify.app" target="_blank"
+                                    class="external-link hover-target"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                            <div class="tech-stack">
+                                <span>HTML5</span><span>CSS</span><span>JavaScript</span><span>Netlify</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Developed career-readiness platform evaluating user skills against roles.</li>
+                            <li>Implemented job-readiness scoring and personalized skill-gap analysis.</li>
+                            <li>Identifies missing skills, reducing manual assessment effort by ~60%.</li>
+                            <li>Deployed on Netlify for 100% online availability.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="two-col-grid">
+                <div class="col-left">
+                    <h2 class="section-title fade-up"><span>Education</span> & Training</h2>
+                    <div class="timeline">
+                        <div class="timeline-item slide-in-left delay-1">
+                            <div class="timeline-dot pulse-dot"></div>
+                            <div class="timeline-date">Aug '25 – Present</div>
+                            <h4 class="timeline-title">B.Tech in CSE</h4>
+                            <p class="timeline-subtitle">Lovely Professional University, Punjab</p>
+                        </div>
+                        <div class="timeline-item slide-in-left delay-2">
+                            <div class="timeline-dot pulse-dot"></div>
+                            <div class="timeline-date">Apr '24 – Mar '25</div>
+                            <h4 class="timeline-title">Intermediate (PCM)</h4>
+                            <p class="timeline-subtitle">MBVB School, Kota, Rajasthan</p>
+                            <p class="timeline-highlight">Percentage: 84%</p>
+                        </div>
+                        <div class="timeline-item slide-in-left delay-3">
+                            <div class="timeline-dot pulse-dot"></div>
+                            <div class="timeline-date">Jun '26 - Jul '26</div>
+                            <h4 class="timeline-title">Web Development Training</h4>
+                            <p class="timeline-subtitle">Self-Paced / Online</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-right">
+                    <h2 id="certifications" class="section-title fade-up delay-1">Certifications</h2>
+                    <div class="cert-grid">
+                        <div class="cert-card glass slide-in-right hover-scale hover-target"
+                            onclick="window.open('Arduino.png', '_blank')" style="cursor: pointer;">
+                            <div class="cert-date">Mar '26</div>
+                            <i class="fas fa-microchip cert-icon floating"></i>
+                            <div>
+                                <h4>Arduino & Embedded Systems</h4>
+                                <p>Udemy</p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-1 hover-scale hover-target"
+                            onclick="window.open('cybersecurity.png', '_blank')" style="cursor: pointer;">
+                            <div class="cert-date">Mar '26</div>
+                            <i class="fas fa-shield-alt cert-icon floating" style="animation-delay: 1s"></i>
+                            <div>
+                                <h4>Intro to Cybersecurity</h4>
+                                <p>Infosys Springboard</p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-2 hover-scale hover-target"
+                            onclick="window.open('python.png', '_blank')" style="cursor: pointer;">
+                            <div class="cert-date">Dec '25</div>
+                            <i class="fab fa-python cert-icon floating" style="animation-delay: 2s"></i>
+                            <div>
+                                <h4>Introduction to Python</h4>
+                                <p>Simplilearn</p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-3 hover-scale hover-target"
+                            onclick="window.open('front end.png', '_blank')" style="cursor: pointer;">
+                            <div class="cert-date">Nov '25</div>
+                            <i class="fab fa-html5 cert-icon floating" style="animation-delay: 0.5s"></i>
+                            <div>
+                                <h4>Frontend Web Development</h4>
+                                <p>Simplilearn</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta-section fade-up delay-1">
+            <div class="cta-card glass tilt-card hover-target">
+                <div class="glass-glare"></div>
+                <h2>Let's build something amazing together</h2>
+                <p>I am actively looking for new practical internships and development roles. My inbox is always open
+                    whether you have a question or just want to say hi!</p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jimitiwari6@gmail.com" target="_blank"
+                    class="cta-btn hover-target">Say Hello <i class="fas fa-paper-plane"></i></a>
+            </div>
+        </section>
+
+        <footer class="fade-up delay-2">
+            <div class="footer-content">
+                <p>&copy; 2026 Jimi Tiwari. Built with passion.</p>
+            </div>
+        </footer>
+    </main>
+
+    <button id="back-to-top" class="hover-target" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
